@@ -1,7 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from scraper import scrape_attendance
+from scrapper import scrape_attendance
 
 app = FastAPI(title="JSSATEB Attendance API")
 
